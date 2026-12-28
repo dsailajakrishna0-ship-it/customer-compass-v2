@@ -6,6 +6,8 @@ This folder holds the Technical Architect documents of the v2 stage of Customer 
 
 Why this matters: one page to find every architecture document, see who owns it, and see which are written, planned or only mentioned.
 
+Editable draw.io copies of the Mermaid diagrams: [drawio/README.md](drawio/README.md).
+
 ## Stage and versioning note
 
 v2 is the **earlier stage** of the product: Python (FastAPI) backend, React web app, Postgres, Qdrant, Ollama and OpenRouter, built in ten stages. The later stages are the repositories `customer-compass-v3` (Python) and `customer-compass-v3-java` (Java). Both already carry a `docs/architecture/` folder on their `main`. This folder follows their layout, numbering and conventions ([02](non-diagrams/02-conventions-and-colour-legend.md)) but contains only what v2's own documents support. Nothing from v3 or v3-java is copied or treated as specified for v2.
